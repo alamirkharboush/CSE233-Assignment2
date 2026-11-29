@@ -1,0 +1,45 @@
+CSE233-Assignment2
+Alamir-Eslam-Kharboush 
+ID: 24100391
+
+Exercise 1 – Using fork()
+
+The fork() system call is used to create a new child process from an existing parent process. The getpid() function is used to display the process ID (PID).
+
+The return value of fork() determines the current process:
+
+* 0: The child process.
+* Positive value: The parent process.
+* -1: Process creation failed.
+
+Exercise 2 – Background Processes
+
+The command sleep 300 & starts a process in the background. The & operator allows the terminal to continue accepting commands while the process is running.
+
+The jobs command is used to display background jobs in the current terminal session.
+
+Exercise 3 – Process Termination
+
+The ps aux command displays information about running processes. The command grep sleep helps locate processes containing the word sleep.
+
+After identifying the process ID, kill PID sends a termination signal to the selected process. The ps command can then be used to check its status.
+
+Exercise 4 – Pausing and Resuming Processes
+
+Linux uses signals to control processes. The command kill -STOP PID pauses a process, while kill -CONT PID resumes its execution.
+
+These commands demonstrate how processes can be temporarily stopped and continued without restarting them.
+
+Exercise 5 – Role of the Linker
+
+The linker combines multiple source files and connects function references between them.
+
+In this exercise, file1.c contains the hello() function, while file2.c contains the main() function that calls it.
+
+Both files are compiled together using GCC to generate one executable program. After modifying a source file and recompiling, the program produces the updated output.
+
+Exercise 6 – Role of the Loader
+
+The loader prepares an executable program for execution by loading it into memory and arranging the resources required to run it.
+
+The ldd command is used to display the shared libraries required by the executable program.
